@@ -1,0 +1,99 @@
+ID;Municipality;Parish;Type;Area_m2;Bedrooms;Price_EUR;Year_Built;Listing_Date;Notes;Source
+1;Porto;Cedofeita;Apartment;42;0;274300;2026.0;2025-10-09;with elevator;Idealista
+2;Porto;Cedofeita;Apartment;63;1;375000;2025.0;2025-10-13;with elevator and balcony;Idealista
+3;Porto;Cedofeita;Apartment;57;1;345000;;2025-09-17;with elevator and garage;Idealista
+4;Porto;Cedofeita;Apartment;117;2+1;700000;2026.0;2025-10-01;with elevator, garage and balcony;Idealista
+5;Porto;Cedofeita;House;218;3;995000;1890.0;2025-08-29;with elevator;Idealista
+6;Porto;Cedofeita;Apartment;59;1;360000;2019.0;2025-05-01;with elevator;Idealista
+7;Porto;Cedofeita;Apartment;39;0;275000;;2025-10-02;;Idealista
+8;Porto;Cedofeita;Apartment;89;0;550000;;2025-09-16;with terrace;Idealista
+9;Porto;Cedofeita;Apartment;51;1;290000;2022.0;2024-11-29;with terrace, balcony and garage;Idealista
+10;Porto;Cedofeita;House;222;4;420000;1951.0;2025-10-09;with garage;Idealista
+11;Porto;Cedofeita;Apartment;72;2;295000;;2025-09-05;;Idealista
+12;Porto;Cedofeita;Apartment;101;2;645000;1987.0;2025-04-24;with elevator and balcony;Idealista
+13;Porto;Cedofeita;House;253;3;690000;1900.0;2025-10-22;;Idealista
+14;Porto;Cedofeita;Apartment;197;3;642000;2010.0;2025-09-16;with elevator and garage;Idealista
+15;Porto;Cedofeita;Apartment;56;1;400000;2023.0;2025-09-07;with elevator and garage;Idealista
+16;Porto;Cedofeita;Apartment;95;4;520000;;2025-09-19;;Idealista
+17;Porto;Cedofeita;Apartment;55;0;295000;2021.0;2025-05-21;;Idealista
+18;Porto;Cedofeita;Apartment;95;3;320000;1989.0;2025-09-08;;Idealista
+19;Porto;Cedofeita;Apartment;71;1+1;360000;;2025-03-02;;Idealista
+20;Porto;Cedofeita;House;31;1;194000;1988.0;2025-10-24;with terrace;ImoVirtual
+21;Porto;Cedofeita;House;108;2;600000;1989.0;2025-10-20;;ImoVirtual
+22;Porto;Cedofeita;House;38;1;230000;2017.0;2025-10-17;;ImoVirtual
+23;Porto;Cedofeita;House;35;1;187500;2025.0;2025-10-16;;ImoVirtual
+24;Porto;Cedofeita;House;39;1;245000;1951.0;2025-09-28;;ImoVirtual
+25;Porto;Cedofeita;Apartment;76;1;355000;2025.0;2025-10-20;with garden, balcony and garage;ImoVirtual
+26;Porto;Cedofeita;Apartment;225;4;1200000;2023.0;2025-10-24;with balcony and garage;ImoVirtual
+27;Porto;Cedofeita;Apartment;36;1;290000;;2025-10-24;with balcony and garage;ImoVirtual
+28;Porto;Cedofeita;Apartment;32;0;239730;1900.0;2025-10-24;with balcony;ImoVirtual
+29;Porto;Cedofeita;Apartment;40;0;220000;;2025-10-24;;ImoVirtual
+30;Porto;Cedofeita;Apartment;59;1;245000;2014.0;2025-10-24;;ImoVirtual
+31;Porto;Cedofeita;Apartment;107;2;320000;;2025-10-22;with balcony;ImoVirtual
+32;Porto;Cedofeita;Apartment;82;2;285000;;2025-10-25;;ImoVirtual
+33;Porto;Cedofeita;Loft;258;1;690000;;2025-10-25;;ImoVirtual
+34;Porto;Cedofeita;Apartment;122;5;860000;2023.0;2025-10-27;with terrace;ImoVirtual
+35;Porto;Cedofeita;Apartment;110;2;620000;1900.0;2025-10-27;with garage;ImoVirtual
+36;Porto;Cedofeita;Apartment;71;2;730000;2023.0;2025-10-20;with elevator;100Domus
+37;Porto;Cedofeita;Apartment;43;1;265000;;2025-10-20;;100Domus
+38;Porto;Cedofeita;Apartment;49;0;220000;2015.0;2025-09-15;with balcony;100Domus
+39;Porto;Cedofeita;Apartment;55;1;280000;;2025-09-15;with terrace and elevator;100Domus
+40;Porto;Cedofeita;Apartment;37;1;225000;2025.0;2025-10-20;with elevator;100Domus
+41;Porto;Cedofeita;Apartment;25;0;175000;2026.0;2025-10-25;;100Domus
+42;Porto;Cedofeita;Apartment;51;1;230000;;2025-10-25;;100Domus
+43;Porto;Cedofeita;Apartment;41;1;450000;2023.0;2025-10-20;with balcony;100Domus
+44;Porto;Cedofeita;Apartment;72;1+1;420000;2026.0;2025-10-20;with garden;100Domus
+45;Porto;Cedofeita;Apartment;135;3;530450;2026.0;2025-09-20;;100Domus
+46;Porto;Cedofeita;House;101;2;447150;2026.0;2025-08-20;with garden;100Domus
+47;Porto;Cedofeita;Apartment;136;2;1298917;2027.0;2025-10-15;with garden;100Domus
+48;Porto;Cedofeita;Apartment;113;2;757100;2026.0;2025-10-09;;100Domus
+49;Porto;Cedofeita;Apartment;100;2;450000;2025.0;2025-10-10;with garden;100Domus
+50;Porto;Cedofeita;Apartment;355;4;1200000;2025.0;2025-10-20;with balcony and elevator;100Domus
+51;Porto;Bonfim;Apartment;133;3;275000;;2025-10-25;with balcony;ImoVirtual
+52;Porto;Bonfim;Apartment;122;2;540000;2025.0;2025-10-27;with balcony, terrace, garage and elevator;ImoVirtual
+53;Porto;Bonfim;Apartment;103;2;605000;2027.0;2025-10-27;;ImoVirtual
+54;Porto;Bonfim;Apartment;138;3;635000;2026.0;2025-10-27;with balcony;ImoVirtual
+55;Porto;Bonfim;Apartment;51;1;280000;2025.0;2025-10-27;with balcony;ImoVirtual
+56;Porto;Bonfim;Apartment;40;0;197000;1990.0;2025-10-27;;ImoVirtual
+57;Porto;Bonfim;Apartment;129;3;560000;2026.0;2025-10-27;with terrace and garage;ImoVirtual
+58;Porto;Bonfim;Apartment;57;2;320000;;2025-10-27;with garden;ImoVirtual
+59;Porto;Bonfim;Apartment;58;1;259000;1989.0;2025-10-26;;ImoVirtual
+60;Porto;Bonfim;Apartment;263;5;750000;2000.0;2025-10-26;with garden and garage;ImoVirtual
+61;Porto;Bonfim;Apartment;75;2;320000;2016.0;2025-10-26;;ImoVirtual
+62;Porto;Bonfim;Apartment;90;2;296000;2005.0;2025-10-26;with terrace, garage and elevator;ImoVirtual
+63;Porto;Bonfim;Apartment;70;2;287000;;2025-10-25;with balcony;ImoVirtual
+64;Porto;Bonfim;Apartment;69;2;367500;2026.0;2025-10-25;with elevator;ImoVirtual
+65;Porto;Bonfim;Apartment;35;0;210000;2026.0;2025-10-24;with balcony;ImoVirtual
+66;Porto;Bonfim;House;182;5;449900;1970.0;2025-10-27;with balcony, garden and terrace;ImoVirtual
+67;Porto;Bonfim;House;38;1;194000;2025.0;2025-10-23;with terrace;ImoVirtual
+68;Porto;Bonfim;House;348;3;995000;2016.0;2025-10-23;with garage, terrace and garden;ImoVirtual
+69;Porto;Bonfim;House;151;4;370000;;2025-10-16;with terrace;ImoVirtual
+70;Porto;Bonfim;House;195;3;750000;;2025-10-21;with terrace and garage;Idealista
+71;Porto;Bonfim;Apartment;55;1;300000;;2025-10-02;;Idealista
+72;Porto;Bonfim;Apartment;144;3;615000;2025.0;2025-10-15;with balcony and elevator;Idealista
+73;Porto;Bonfim;Loft;46;0;215000;2018.0;2025-10-22;;Idealista
+74;Porto;Bonfim;House;318;5;1395000;;2025-10-27;with garden;Idealista
+75;Porto;Bonfim;Apartment;38;0;197000;2018.0;2025-09-30;;Idealista
+76;Porto;Bonfim;Apartment;146;2;530000;;2025-09-27;;Idealista
+77;Porto;Bonfim;Apartment;137;2;575000;;2025-10-08;with balcony and elevator;Idealista
+78;Porto;Bonfim;Apartment;77;0;235000;2015.0;2025-08-25;;Idealista
+79;Porto;Bonfim;Apartment;137;2;585000;;2025-09-22;with balcony and garage;Idealista
+80;Porto;Bonfim;Apartment;189;3;465000;1969.0;2025-05-20;with balcony;Idealista
+81;Porto;Bonfim;Apartment;44;1;236000;2025.0;2025-10-27;with balcony and elevator;Idealista
+82;Porto;Bonfim;Apartment;70;1;450000;;2025-06-05;;Idealista
+83;Porto;Bonfim;Apartment;66;1;345000;;2025-06-05;with balcony and elevator;Idealista
+84;Porto;Bonfim;Apartment;51;1;280000;2025.0;2025-10-27;with balcony;Idealista
+85;Porto;Bonfim;Apartment;34;0;227500;2018.0;2025-09-25;with terrace;Idealista
+86;Porto;Bonfim;Apartment;44;1;229000;2026.0;2025-09-20;with elevator;100Domus
+87;Porto;Bonfim;House;113;3;680000;2020.0;2025-10-25;with garage and garden;100Domus
+88;Porto;Bonfim;Apartment;53;0;280000;;2025-10-20;;100Domus
+89;Porto;Bonfim;Apartment;126;3;470000;2025.0;2025-09-15;with terrace and garage;100Domus
+90;Porto;Bonfim;Apartment;148;4;520000;1965.0;2025-08-18;;100Domus
+91;Porto;Bonfim;Apartment;41;0;249500;2025.0;2025-10-27;with balcony;100Domus
+92;Porto;Bonfim;Apartment;35;0;275000;2026.0;2025-10-20;with garden;100Domus
+93;Porto;Bonfim;Apartment;61;2;265000;2025.0;2025-10-19;;100Domus
+94;Porto;Bonfim;Apartment;84;2;387500;2025.0;2025-10-20;with balcony and garage;100Domus
+95;Porto;Bonfim;Apartment;54;1;302000;;2025-09-30;;100Domus
+96;Porto;Bonfim;Apartment;45;1;269000;2026.0;2025-10-27;with balcony;100Domus
+97;Porto;Bonfim;Apartment;62;2;286600;;2025-10-20;with balcony;100Domus
+98;Porto;Bonfim;Apartment;91;2+1;215000;1960.0;2025-10-27;;100Domus
